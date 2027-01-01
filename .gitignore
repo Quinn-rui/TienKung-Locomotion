@@ -1,0 +1,19 @@
+# Local credentials / remote server scripts and artifacts
+.env
+.env.*
+*.pem
+*.key
+*.onnx
+*.pt
+*.pth
+*.ckpt
+*.zip
+*.pdf
+*.mp4
+*.log
+__pycache__/
+.venv/
+logs/
+recomputed_results/
+assets/
+checkpoints/
